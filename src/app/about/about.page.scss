@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+ion-content {
+  --background: #fcfcfc;
+
+  &::part(scroll) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+  }
+}
+
+ion-header {
+    display: none;
+}
+
+ion-card {
+  width: 90%;
+  max-width: 400px;
+  min-height: 600px; 
+  border-radius: 20px;
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  background: #44043f;
+  gap: 15px;
+}
+
+h2, h3 {
+  font-family: "Quicksand", sans-serif;
+  color: #ffffff;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+h2 { font-size: 24px; margin-bottom: 20px; }
+h3 { font-size: 18px; margin-top: 20px; color: #ba64ec; } /* Destaque em roxo claro */
+
+
+ion-card-content {
+  text-align: center;
+  font-size: 16px;
+  color: #c0bcbc;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  font-family: "Quicksand", sans-serif;
+  line-height: 1.5;
+  flex: 1; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;
+}
+
+@keyframes pulsar {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+ion-button {
+  margin-bottom: 50px;
+  width: 80%;
+  height: 50px; 
+  --color: white;
+  --font-family: "Quicksand", sans-serif;
+  --font-weight: 500;
+  --font-size: 17px;
+  --box-shadow: 0 0.7em 1.5em -0.5em #4d36d0be;
+  --background: linear-gradient(
+    0deg,
+    rgba(77, 54, 208, 1) 0%,
+    rgba(132, 116, 254, 1) 100%
+  );
+  --border-radius: 20em;
+  margin-inline: auto;  
+  animation: pulsar 2s infinite ease-in-out;
+}
+
+ion-button:hover { --box-shadow: 0 0.5em 1.5em -0.5em #4d36d0be; }
+ion-button:active { --box-shadow: 0 0.3em 1em -0.5em #4d36d0be; }
+
